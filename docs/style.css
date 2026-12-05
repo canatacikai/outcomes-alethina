@@ -106,3 +106,4 @@ footer nav a{padding:0}
 .grid:has(.card2:nth-child(2):last-child) .card2:nth-child(2)::before{background-color:#fff}
 .choice.public{background:var(--green)}
 .choice.philanthropy{background:var(--blue)}
+.choice.philanthropy::before{background-color:#fff}
