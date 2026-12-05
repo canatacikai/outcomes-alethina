@@ -1,5 +1,9 @@
-title: Privacy notice
-description: Draft for legal review.
+title: Privacy
+description: How this site handles personal data.
 ---
-# Privacy notice (draft)
-[To be drafted for review under KVKK (Türkiye), GDPR (European Union) and POPIA (South Africa). The site needs no account to read. The request form is not yet connected to anything.]
+# Privacy
+This site has no accounts, sets no cookies and runs no analytics. GitHub hosts the site and may record technical visit data such as IP addresses.
+
+If you email us, we use your details only to reply to you and keep them no longer than needed. To ask us to delete your messages, email the address on the request page.
+
+A full privacy notice under KVKK (Türkiye), GDPR (European Union) and POPIA (South Africa) will be added if the site begins to collect data through forms.

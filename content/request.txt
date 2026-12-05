@@ -1,7 +1,14 @@
 title: Request a conversation
-description: Draft request page. No form backend connected yet.
+description: Contact Alethina Impact about a workshop or a conversation.
 ---
 # Request a workshop or a conversation
-Tell us which description fits you and the outcome you want to work on.
+Tell us which description fits you and the outcome you want to work on. Send a short email and we will reply.
 
-## form
+## What to include
+- Your organization and country.
+- Whether you are a public entity or a philanthropic institution.
+- The outcome you want to work on, in two or three sentences.
+
+[Email us](mailto:can@alethina.com?subject=Commissioner%27s%20Pathway%20request){button}
+
+Please do not include names or personal details of residents, staff or service users.

@@ -1,13 +1,22 @@
-title: Commissioner's Pathway
-description: Draft. Two routes: public entities and philanthropic institutions.
+title: Commissioner's Pathway by Alethina Impact
+description: Commissioning for outcomes. Routes for public entities and philanthropic institutions.
 ---
-# Pay for outcomes, not activities
-Commissioner's Pathway helps organizations that spend money to solve complex problems. Choose the description that fits you.
+# Pay for the outcomes you want, not the activities you fund
+Commissioner's Pathway helps organizations that spend money on complex problems. Choose the description that fits you.
 
 ## choice
-public | I work for a public entity | A government, municipality or agency that buys goods and services. | Move from paying for inputs and activities to commissioning outcomes. | /public/
-philanthropy | I work for a philanthropic institution | A foundation, fund or other grant maker. | Recycle capital, or fund the outcome instead of separate services. | /philanthropy/
+public | I work for a public entity | A government, municipality or agency that buys goods and services. | Shift from paying for inputs and activities to commissioning outcomes. | /public/
+philanthropy | I work for a philanthropic institution | A foundation, fund or other grant maker. | Recycle your capital, or fund the outcome instead of separate services. | /philanthropy/
 ## end
 
-## Not sure which one fits?
-Both routes start with the same question: what outcome do you want, and for whom. [Request a conversation](/request/) and we will point you to the right one.
+## Two ways to think about the same shift
+Public entities and philanthropic institutions face the same problem: money flows to activities, and the outcome belongs to no one. Both routes start from the outcome and work back.
+- **For public entities.** Commission outcomes. Providers have room to adapt, and payment follows what is achieved.
+- **For philanthropic institutions.** Recycle capital through outcomes-based contracts, or become an outcome funder.
+
+## How we work with you
+1. **Define the outcome.** What should change, for whom, and how will you know.
+2. **Compare routes.** Buy conventionally, manage for outcomes, or link money to outcomes. Conventional procurement is often the right answer.
+3. **Review financing structures.** Only after the problem is clear, and only the ones that help.
+
+[Request a conversation](/request/){button}

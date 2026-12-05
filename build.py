@@ -1,46 +1,93 @@
-import re,html,pathlib,sys
+import re,html,pathlib
 R=pathlib.Path(__file__).parent;C=R/'content';D=R/'docs'
 D.mkdir(exist_ok=True)
-NAV=[('/','Home'),('/public/','Public entities'),('/philanthropy/','Philanthropic institutions'),('/request/','Request'),('/about/','About')]
+NAV=[('/public/','Public entities'),('/philanthropy/','Philanthropic institutions'),('/about/','About'),('/request/','Contact')]
 DISC="Alethina Impact wrote this program and sells related advisory services. Nothing here is legal, financial or procurement advice. Rules differ by country."
+def T(x,y,t,w='400',s=15,a='middle',f='#133144'):
+    return f'<text x="{x}" y="{y}" text-anchor="{a}" font-size="{s}" font-weight="{w}" fill="{f}">{t}</text>'
+def box(x,y,w,h,fill,stroke,lines,tc='#133144'):
+    out=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{fill}" stroke="{stroke}" stroke-width="2"/>'
+    n=len(lines);
+    for i,l in enumerate(lines): out+=T(x+w/2,y+h/2+5+(i-(n-1)/2)*18,l,'700' if i==0 else '400',15,'middle',tc)
+    return out
+def arrow(x1,y1,x2,y2,c='#DCFF96'):
+    return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{c}" stroke-width="3" fill="none" marker-end="url(#ah)"/>'
+DEFS='<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#DCFF96"/></marker></defs>'
+def svg(label,body,h):
+    return f'<svg class="diagram" viewBox="0 0 520 {h}" role="img" aria-label="{label}">{DEFS}{body}</svg>'
+DIAGRAMS={
+'shift':svg('Today money flows to inputs and activities. With commissioning, payment follows the outcome.',
+ T(10,26,'TODAY','700',13,'start','#D8E6EB')+box(10,40,140,64,'#1d4560','#D8E6EB',['Inputs','staff, supplies'],'#fff')+arrow(150,72,190,72)+box(190,40,140,64,'#1d4560','#D8E6EB',['Activities','hours, projects'],'#fff')+arrow(330,72,370,72,'#7f97a6')+box(370,40,140,64,'#133144','#7f97a6',['Outcome','owned by no one'],'#b8c9d3')
+ +T(10,162,'COMMISSIONING','700',13,'start','#D8E6EB')+box(10,176,200,76,'#DCFF96','#DCFF96',['Outcome','defined and checked'])+arrow(210,214,270,214)+box(270,176,240,76,'#1d4560','#D8E6EB',['Payment follows','providers choose the method'],'#fff'),270),
+'recycle':svg('Capital finances a delivery organization. Outcomes are achieved. An outcome funder pays. Capital returns and is used again.',
+ box(10,20,200,70,'#1d4560','#D8E6EB',['Your capital','finances delivery'],'#fff')+arrow(210,55,300,55)+box(300,20,210,70,'#1d4560','#D8E6EB',['Delivery partners','work toward outcomes'],'#fff')
+ +arrow(405,90,405,150)+box(300,150,210,70,'#DCFF96','#DCFF96',['Outcomes achieved','and checked'])+arrow(300,185,210,185)
+ +box(10,150,200,70,'#1d4560','#D8E6EB',['Outcome funder','pays for results'],'#fff')+arrow(110,150,110,95)
+ +T(260,262,'Repaid capital can be used again','400',14,'middle','#D8E6EB'),280)}
 def inline(t):
     t=html.escape(t,quote=False)
     t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t)
+    t=re.sub(r'\[([^\]]+)\]\(([^)]+)\)\{button\}',r'<a class="btn" href="\2">\1</a>',t)
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<a href="\2">\1</a>',t)
-def form():
-    return '''<form action="#" method="post" onsubmit="return false">
-<p><b>Draft: this form is not connected. Nothing is sent or saved.</b></p>
-<label for="aud">Which fits you?</label><select id="aud" name="audience"><option value="public">Public entity</option><option value="philanthropy">Philanthropic institution</option><option value="unsure">Not sure</option></select>
-<label for="n">Your name</label><input id="n" name="name" autocomplete="name">
-<label for="e">Work email</label><input id="e" name="email" type="email" autocomplete="email">
-<label for="o">Organization and country</label><input id="o" name="org">
-<label for="p">The outcome you want to work on (two or three sentences)</label><textarea id="p" name="outcome" rows="4"></textarea>
-<p><input id="c" type="checkbox" style="width:auto"> <label for="c" style="display:inline">I agree that Alethina Impact may use these details to reply. Draft consent text, pending legal review.</label></p>
-<button type="button">Send request</button></form>'''
+def blocks(lines):
+    out=[];i=0
+    while i<len(lines):
+        l=lines[i]
+        if l.startswith('- '):
+            items=[]
+            while i<len(lines) and lines[i].startswith('- '): items.append(lines[i][2:]);i+=1
+            if all(x.startswith('**') for x in items):
+                cards=''.join('<div class="card2">'+re.sub(r'^\*\*(.+?)\.?\*\*\s*',r'<h3>\1</h3><p>',inline(x).replace('<b>','**').replace('</b>','**'))+'</p></div>' for x in items)
+                out.append(f'<div class="grid">{cards}</div>')
+            else: out.append('<ul>'+''.join(f'<li>{inline(x)}</li>' for x in items)+'</ul>')
+            continue
+        if re.match(r'\d\. ',l):
+            items=[]
+            while i<len(lines) and re.match(r'\d\. ',lines[i]): items.append(lines[i][3:]);i+=1
+            out.append('<ol class="steps">'+''.join('<li>'+re.sub(r'^<b>(.+?)\.?</b>\s*',r'<h3>\1</h3><p>',inline(x))+'</p></li>' for x in items)+'</ol>');continue
+        if l.startswith('> '): out.append(f'<blockquote>{inline(l[2:])}</blockquote>')
+        elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
+        elif l.strip():
+            if l.strip().endswith('{button}') and l.startswith('['): out.append(f'<p class="cta">{inline(l)}</p>')
+            else: out.append(f'<p>{inline(l)}</p>')
+        i+=1
+    return '\n'.join(out)
+def choice(lines):
+    cards=''
+    for line in lines:
+        k,t,d,v,u=[x.strip() for x in line.split('|')]
+        cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Philanthropy"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
+    return f'<div class="choices">{cards}</div>'
 def render(src):
     head,body=src.read_text().split('\n---\n',1)
     meta=dict(l.split(': ',1) for l in head.splitlines())
-    out=[];lst=False;choice=False
-    for line in body.splitlines():
-        if line=='## choice': choice=True;out.append('<div class="cards">');continue
-        if line=='## end': choice=False;out.append('</div>');continue
-        if line=='## form': out.append(form());continue
-        if choice:
-            k,t,d,v,u=[x.strip() for x in line.split('|')]
-            out.append(f'<a class="card" href="{u}"><h2>{inline(t)}</h2><p>{inline(d)}</p><p>{inline(v)}</p><span class="go">Go to this route</span></a>');continue
-        if line.startswith('- '):
-            if not lst: out.append('<ul>');lst=True
-            out.append(f'<li>{inline(line[2:])}</li>');continue
-        if lst: out.append('</ul>');lst=False
-        if line.startswith('## '): out.append(f'<h2>{inline(line[3:])}</h2>')
-        elif line.startswith('# '): out.append(f'<h1>{inline(line[2:])}</h1>')
-        elif line.strip(): out.append(f'<p>{inline(line)}</p>')
-    if lst: out.append('</ul>')
-    return meta,'\n'.join(out)
-def page(meta,body):
+    lines=body.splitlines()
+    hero=[];secs=[];cur=None;i=0;ch=None
+    while i<len(lines):
+        l=lines[i]
+        if l=='## choice':
+            j=lines.index('## end',i);ch=choice(lines[i+1:j]);i=j+1;continue
+        if l.startswith('## '): cur=[l[3:],[]];secs.append(cur)
+        elif cur is None: hero.append(l)
+        else: cur[1].append(l)
+        i+=1
+    h1=[x for x in hero if x.startswith('# ')][0][2:]
+    rest=[x for x in hero if not x.startswith('# ')]
+    diag=[x for x in rest if x.startswith('::diagram')]
+    txt=[x for x in rest if not x.startswith('::diagram')]
+    side=DIAGRAMS[diag[0].split()[1]] if diag else ''
+    out=f'<section class="hero"><div class="wrap hero-in{" two" if side else ""}"><div><h1>{html.escape(h1)}</h1>{blocks(txt)}</div>{side}</div>'
+    if ch: out+=f'<div class="wrap">{ch}</div>'
+    out+='</section>'
+    for n,(t,ls) in enumerate(secs):
+        out+=f'<section class="band b{n%3}"><div class="wrap"><h2>{inline(t)}</h2>{blocks(ls)}</div></section>'
+    return meta,out
+def page(meta,body,hero_home=False):
     nav=''.join(f'<a href="{u}">{n}</a>' for u,n in NAV)
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{html.escape(meta["title"])}</title><meta name="description" content="{html.escape(meta["description"])}"><link rel="stylesheet" href="/style.css"></head><body><div class="banner">Draft. Not approved for publication.</div><header><strong>Commissioner's Pathway by Alethina Impact</strong><nav aria-label="Main">{nav}</nav></header><main>{body}</main><footer>{DISC}</footer></body></html>'''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{html.escape(meta["title"])}</title><meta name="description" content="{html.escape(meta["description"])}"><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="/">Commissioner&rsquo;s Pathway</a><nav aria-label="Main">{nav}</nav><a class="mark" href="https://alethina.com" aria-label="Alethina Impact">alethina<span> impact</span></a></div></header><main id="main">{body}</main><footer><div class="wrap"><p class="mark light">alethina<span> impact</span></p><p>{DISC}</p><p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/request/">Contact</a></p></div></footer></body></html>'''
+import shutil
 for name,path in [('home','index.html'),('public','public/index.html'),('philanthropy','philanthropy/index.html'),('request','request/index.html'),('about','about/index.html'),('privacy','privacy/index.html')]:
     m,b=render(C/f'{name}.txt');p=D/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(page(m,b))
 (D/'style.css').write_text((R/'style.css').read_text())
-(D/'CNAME').write_text('outcomes.alethina.com\n');(D/'.nojekyll').write_text('');print('built')
+(D/'CNAME').write_text('outcomes.alethina.com\n');(D/'.nojekyll').write_text('')
+print('built')
