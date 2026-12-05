@@ -1,0 +1,16 @@
+:root{--ink:#133144;--bg:#F5F7F5;--blue:#D8E6EB;--green:#DBE3D9;--accent:#DCFF96}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Calibri,Carlito,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px}h2{font-size:26px;margin:32px 0 8px}
+a{color:var(--ink)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.banner{background:var(--ink);color:#fff;padding:8px 6%;font-size:15px}
+header,main,footer{padding:0 6%}header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+nav a{display:inline-block;padding:10px 12px}
+main{max-width:70em;padding-bottom:48px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:24px}
+.card{display:block;background:#fff;border-top:6px solid var(--ink);border-radius:8px;padding:24px;text-decoration:none}
+.card:hover{background:var(--blue)}.card h2{margin-top:0}.card .go{display:inline-block;margin-top:12px;font-weight:700;text-decoration:underline}
+form label{display:block;margin:16px 0 4px}input,select,textarea{width:100%;max-width:32em;padding:10px;font:inherit;color:var(--ink);border:1px solid var(--ink);border-radius:4px;background:#fff}
+button{margin-top:20px;padding:14px 26px;font:inherit;font-weight:700;color:var(--ink);background:var(--accent);border:1px solid var(--ink);border-radius:4px;cursor:pointer}
+footer{background:var(--green);padding-top:20px;padding-bottom:20px;font-size:16px}

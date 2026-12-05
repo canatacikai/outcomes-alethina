@@ -1,0 +1,27 @@
+title: For public entities
+description: Draft. Value proposition and examples for public entities.
+---
+# From paying for inputs to commissioning outcomes
+Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Commissioning for outcomes starts from the change you want and pays for progress toward it.
+
+## What changes for you
+- **More efficiency.** Providers are free to adjust the method, and payment follows what is achieved.
+- **Working capital for providers.** An outcomes-based contract can give providers and their financers the certainty to raise working capital against it. This is a draft claim to be checked by country.
+- **Better fit for complex problems.** Problems that no single service solves, such as youth unemployment or water loss, need several actors to share one result.
+
+## Examples to help you picture it
+[Example slots. Each will be written from public sources and name its country. At least one will show a weak result.]
+- Example 1: reducing water lost from pipes (invented illustration, to be replaced by a real case).
+- Example 2: employment outcomes for young people (real case to be selected).
+- Example 3: an outcome that did not work, and why (real case to be selected).
+
+## Three routes, one starting point
+- **Buy conventionally, with clear outcomes.** Often the right answer.
+- **Manage for outcomes.** Add outcome measures and reviews to the contract.
+- **Link money to outcomes.** Some payment or financing depends on checked results.
+
+## Where this does not fit
+Outcomes cannot be measured at reasonable cost, the method is already known to work, or providers cannot influence the result. Rules differ by country, and nothing here is legal advice.
+
+## Next step
+[Request a workshop](/request/?audience=public): a leadership briefing, a one-day team workshop or a half-day project follow-up. Fees are not set.

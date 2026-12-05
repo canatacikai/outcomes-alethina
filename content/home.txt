@@ -1,0 +1,13 @@
+title: Commissioner's Pathway
+description: Draft. Two routes: public entities and philanthropic institutions.
+---
+# Pay for outcomes, not activities
+Commissioner's Pathway helps organizations that spend money to solve complex problems. Choose the description that fits you.
+
+## choice
+public | I work for a public entity | A government, municipality or agency that buys goods and services. | Move from paying for inputs and activities to commissioning outcomes. | /public/
+philanthropy | I work for a philanthropic institution | A foundation, fund or other grant maker. | Recycle capital, or fund the outcome instead of separate services. | /philanthropy/
+## end
+
+## Not sure which one fits?
+Both routes start with the same question: what outcome do you want, and for whom. [Request a conversation](/request/) and we will point you to the right one.
