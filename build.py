@@ -1,7 +1,7 @@
 import re,html,pathlib
 R=pathlib.Path(__file__).parent;C=R/'content';D=R/'docs'
 D.mkdir(exist_ok=True)
-NAV=[('/public/','Public entities'),('/philanthropy/','Philanthropic institutions'),('/about/','About'),('/request/','Contact')]
+NAV=[('/public/','Public entities'),('/philanthropy/','Philanthropic institutions'),('https://www.alethina.com/about-us','About'),('/request/','Contact')]
 DISC="Alethina Impact wrote this program and sells related advisory services. Nothing here is legal, financial or procurement advice. Rules differ by country."
 def T(x,y,t,w='400',s=15,a='middle',f='#133144'):
     return f'<text x="{x}" y="{y}" text-anchor="{a}" font-size="{s}" font-weight="{w}" fill="{f}">{t}</text>'
@@ -84,9 +84,9 @@ def render(src):
     return meta,out
 def page(meta,body,hero_home=False):
     nav=''.join(f'<a href="{u}">{n}</a>' for u,n in NAV)
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{html.escape(meta["title"])}</title><meta name="description" content="{html.escape(meta["description"])}"><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="/">Commissioner&rsquo;s Pathway</a><nav aria-label="Main">{nav}</nav><a class="mark" href="https://alethina.com" aria-label="Alethina Impact">alethina<span> impact</span></a></div></header><main id="main">{body}</main><footer><div class="wrap"><p class="mark light">alethina<span> impact</span></p><p>{DISC}</p><p><a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/request/">Contact</a></p></div></footer></body></html>'''
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>{html.escape(meta["title"])}</title><meta name="description" content="{html.escape(meta["description"])}"><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="/">Commissioner&rsquo;s Pathway</a><nav aria-label="Main">{nav}</nav><a class="mark" href="https://alethina.com" aria-label="Alethina Impact">alethina<span> impact</span></a></div></header><main id="main">{body}</main><footer><div class="wrap"><p class="mark light">alethina<span> impact</span></p><p>{DISC}</p><p><a href="https://www.alethina.com/about-us">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/request/">Contact</a></p></div></footer></body></html>'''
 import shutil
-for name,path in [('home','index.html'),('public','public/index.html'),('philanthropy','philanthropy/index.html'),('request','request/index.html'),('about','about/index.html'),('privacy','privacy/index.html')]:
+for name,path in [('home','index.html'),('public','public/index.html'),('philanthropy','philanthropy/index.html'),('request','request/index.html'),('privacy','privacy/index.html')]:
     m,b=render(C/f'{name}.txt');p=D/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(page(m,b))
 (D/'style.css').write_text((R/'style.css').read_text())
 (D/'CNAME').write_text('outcomes.alethina.com\n');(D/'.nojekyll').write_text('')
