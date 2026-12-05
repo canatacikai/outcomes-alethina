@@ -64,3 +64,35 @@ header .sub{background:#16293b;border-top:1px solid #2c4a5e}
 header .sub .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-top:6px;padding-bottom:6px}
 header .sub .brand{font-size:18px;color:#fff;text-decoration:none;margin-right:auto}
 header .sub nav a{color:#d8e6eb;font-size:15px}
+
+/* color and visuals */
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(220,255,150,.30),rgba(220,255,150,0) 70%)}
+.hero::after{content:"";position:absolute;left:-90px;bottom:-130px;width:320px;height:320px;border-radius:50%;border:48px solid rgba(216,230,235,.10)}
+.hero>.wrap{position:relative;z-index:1}
+.band{position:relative;overflow:hidden}
+.band>.wrap{position:relative;z-index:1}
+.b1::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:rgba(220,255,150,.45)}
+.b2::after{content:"";position:absolute;left:-70px;bottom:-90px;width:240px;height:240px;border-radius:50%;background:rgba(216,230,235,.7)}
+.b0::after{content:"";position:absolute;right:6%;bottom:-60px;width:140px;height:140px;border-radius:28px;transform:rotate(18deg);background:rgba(220,255,150,.35)}
+.card2{position:relative;padding-top:84px}
+.card2::before{content:"";position:absolute;left:24px;top:22px;width:48px;height:48px;border-radius:14px;background-color:var(--accent);background-repeat:no-repeat;background-position:center;background-size:26px}
+.card2:nth-child(6n+1){border-top-color:#9bd14a}.card2:nth-child(6n+2){border-top-color:#7fb3c7}.card2:nth-child(6n+3){border-top-color:var(--ink)}
+.card2:nth-child(6n+4){border-top-color:#9bd14a}.card2:nth-child(6n+5){border-top-color:#7fb3c7}.card2:nth-child(6n+6){border-top-color:var(--ink)}
+.card2:nth-child(6n+2)::before,.card2:nth-child(6n+5)::before{background-color:var(--blue)}
+.card2:nth-child(6n+3)::before,.card2:nth-child(6n+6)::before{background-color:var(--green)}
+.card2:nth-child(6n+1)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%221.5%22/%3E%3C/svg%3E")}
+.card2:nth-child(6n+2)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2017h6a4%204%200%200%200%204-4V7%22/%3E%3Cpath%20d%3D%22M10%2011l4-4%204%204%22/%3E%3Ccircle%20cx%3D%224%22%20cy%3D%2217%22%20r%3D%221.5%22/%3E%3C/svg%3E")}
+.card2:nth-child(6n+3)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2020V10M10%2020V4M16%2020v-8M22%2020H2%22/%3E%3C/svg%3E")}
+.card2:nth-child(6n+4)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l8%203v6c0%205-3.5%208-8%209-4.5-1-8-4-8-9V6z%22/%3E%3Cpath%20d%3D%22M8.5%2012l2.5%202.5L16%209.5%22/%3E%3C/svg%3E")}
+.card2:nth-child(6n+5)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2011a8%208%200%200%200-14-4M4%204v4h4%22/%3E%3Cpath%20d%3D%22M4%2013a8%208%200%200%200%2014%204M20%2020v-4h-4%22/%3E%3C/svg%3E")}
+.card2:nth-child(6n+6)::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%229%22%20cy%3D%228%22%20r%3D%223.2%22/%3E%3Cpath%20d%3D%22M3%2020c0-3.5%202.7-6%206-6s6%202.5%206%206%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%229%22%20r%3D%222.4%22/%3E%3Cpath%20d%3D%22M17%2014c2.5%200%204.5%202%204.5%205%22/%3E%3C/svg%3E")}
+
+.steps li{border-top:5px solid var(--accent);box-shadow:0 2px 10px rgba(19,49,68,.08)}
+.steps li:nth-child(2){border-top-color:#7fb3c7}.steps li:nth-child(2)::before{background:var(--blue)}
+.steps li:nth-child(3){border-top-color:var(--ink)}.steps li:nth-child(3)::before{background:var(--green)}
+.choice::before{content:"";display:block;width:56px;height:56px;border-radius:16px;background-color:var(--accent);background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2020V10M10%2020V4M16%2020v-8M22%2020H2%22/%3E%3C/svg%3E");background-position:center;background-repeat:no-repeat;background-size:30px}
+.choice.philanthropy::before{background-color:var(--blue)}
+blockquote{background:rgba(220,255,150,.35);border-left:6px solid var(--accent);box-shadow:inset 0 0 0 0 transparent;border-radius:0 12px 12px 0;padding:18px 22px}
+.btn{box-shadow:0 4px 0 rgba(19,49,68,.25)}
+.choice.philanthropy::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23133144%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2011a8%208%200%200%200-14-4M4%204v4h4%22/%3E%3Cpath%20d%3D%22M4%2013a8%208%200%200%200%2014%204M20%2020v-4h-4%22/%3E%3C/svg%3E")}
