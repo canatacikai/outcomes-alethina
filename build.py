@@ -17,7 +17,7 @@ def svg(label,body,h):
     return f'<svg class="diagram" viewBox="0 0 520 {h}" role="img" aria-label="{label}">{DEFS}{body}</svg>'
 DIAGRAMS={
 'shift':svg('Today money flows to inputs and activities. With commissioning, payment follows the outcome.',
- T(10,26,'TODAY','700',13,'start','#D8E6EB')+box(10,40,140,64,'#1d4560','#D8E6EB',['Inputs','staff, supplies'],'#fff')+arrow(150,72,190,72)+box(190,40,140,64,'#1d4560','#D8E6EB',['Activities','hours, projects'],'#fff')+arrow(330,72,370,72,'#7f97a6')+box(370,40,140,64,'#133144','#7f97a6',['Outcome','owned by no one'],'#b8c9d3')
+ T(10,26,'TODAY','700',13,'start','#D8E6EB')+box(10,40,140,64,'#1d4560','#D8E6EB',['Inputs','staff, supplies'],'#fff')+arrow(150,72,190,72)+box(190,40,140,64,'#1d4560','#D8E6EB',['Activities','hours, projects'],'#fff')+arrow(330,72,370,72,'#7f97a6')+box(370,40,140,64,'#133144','#7f97a6',['Outcomes','owned by no one'],'#b8c9d3')
  +T(10,162,'COMMISSIONING','700',13,'start','#D8E6EB')+box(10,176,200,76,'#DCFF96','#DCFF96',['Outcome','defined and checked'])+arrow(210,214,270,214)+box(270,176,240,76,'#1d4560','#D8E6EB',['Payment follows','providers choose the method'],'#fff'),270),
 'recycle':svg('Capital finances a delivery organization. Outcomes are achieved. An outcome funder pays. Capital returns and is used again.',
  box(10,20,200,70,'#1d4560','#D8E6EB',['Your capital','finances delivery'],'#fff')+arrow(210,55,300,55)+box(300,20,210,70,'#1d4560','#D8E6EB',['Delivery partners','work toward outcomes'],'#fff')
