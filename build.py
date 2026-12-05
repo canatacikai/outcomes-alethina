@@ -1,7 +1,7 @@
 import re,html,pathlib
 R=pathlib.Path(__file__).parent;C=R/'content';D=R/'docs'
 D.mkdir(exist_ok=True)
-NAV=[('/public/','Public entities'),('/philanthropy/','Philanthropic institutions'),('/request/','Request')]
+NAV=[('/public/','Public entities'),('/philanthropy/','Grant makers'),('/request/','Request')]
 DISC="Alethina Impact wrote this program and sells related advisory services. Nothing here is legal, financial or procurement advice. Rules differ by country."
 def T(x,y,t,w='400',s=15,a='middle',f='#133144'):
     return f'<text x="{x}" y="{y}" text-anchor="{a}" font-size="{s}" font-weight="{w}" fill="{f}">{t}</text>'
@@ -56,7 +56,7 @@ def choice(lines):
     cards=''
     for line in lines:
         k,t,d,v,u=[x.strip() for x in line.split('|')]
-        cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Philanthropy"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
+        cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Grant makers"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
     return f'<div class="choices">{cards}</div>'
 def render(src):
     head,body=src.read_text().split('\n---\n',1)

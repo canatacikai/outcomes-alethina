@@ -1,22 +1,22 @@
 title: Commissioner's Pathway by Alethina Impact
-description: Commissioning for outcomes. Routes for public entities and philanthropic institutions.
+description: Commissioning for outcomes. Routes for public entities and for grant makers: philanthropies, development agencies and NGOs.
 ---
 # Pay for the outcomes you want, not the activities you fund
 Commissioner's Pathway helps organizations that spend money on complex problems. Choose the description that fits you.
 
 ## choice
 public | I work for a public entity | A government, municipality or agency that buys goods and services. | Shift from paying for inputs and activities to commissioning outcomes. | /public/
-philanthropy | I work for a philanthropic institution | A foundation, fund or other grant maker. | Recycle your capital, or fund the outcome instead of separate services. | /philanthropy/
+philanthropy | I make grants | A foundation, development agency, NGO or other organization that funds programs. | Recycle your capital, or fund the outcome instead of separate services. | /philanthropy/
 ## end
 
 ## Two ways to think about the same shift
-Public entities and philanthropic institutions face the same problem: money flows to activities, and the outcome belongs to no one. Both routes start from the outcome and work back.
+Public entities and grant makers face the same problem: money flows to activities, and the outcome belongs to no one. Both routes start from the outcome and work back.
 - **For public entities.** Commission outcomes. Providers have room to adapt, and payment follows what is achieved.
-- **For philanthropic institutions.** Recycle capital through outcomes-based contracts, or become an outcome funder.
+- **For grant makers.** Foundations, development agencies and NGOs can recycle capital through outcomes-based contracts, or become an outcome funder.
 
 ## How we work with you
-1. **Define the outcome.** What should change, for whom, and how will you know. Public entities set the result they answer for. Philanthropic institutions set the result they want to finance or fund.
-2. **Compare routes.** Public entities can buy conventionally, manage for outcomes, or link payment to outcomes. Philanthropic institutions can keep granting, invest in providers that deliver outcomes, or pay for outcomes directly. Conventional procurement and plain grants are often the right answer.
-3. **Structure the financing.** Design the contract, measurement and payment structure that fits the problem. Public entities engage investors and funders to finance delivery. Philanthropic institutions act as social investors, recycling capital through outcomes-based contracts, or as outcome funders. Only after the problem is clear.
+1. **Define the outcome.** What should change, for whom, and how will you know. Public entities set the result they answer for. Grant makers set the result they want to finance or fund.
+2. **Compare routes.** Public entities can buy conventionally, manage for outcomes, or link payment to outcomes. Grant makers can keep granting, invest in providers that deliver outcomes, or pay for outcomes directly. Conventional procurement and plain grants are often the right answer.
+3. **Structure the financing.** Design the contract, measurement and payment structure that fits the problem. Public entities engage investors and funders to finance delivery. Grant makers act as social investors, recycling capital through outcomes-based contracts, or as outcome funders. Only after the problem is clear.
 
 [Request a conversation](/request/){button}
