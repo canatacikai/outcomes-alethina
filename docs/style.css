@@ -56,3 +56,11 @@ footer nav{display:flex;flex-direction:column;gap:14px;font-size:19px}
 footer nav a{color:#fff;text-decoration:none}footer nav a:hover,footer nav a:focus{text-decoration:underline}
 footer .fnote{font-size:15px;color:#b8c9d3;line-height:1.5}footer .fnote p{margin:0 0 12px}footer .fnote a{color:#fff}
 @media(max-width:820px){footer .fgrid{grid-template-columns:1fr;gap:32px}}
+
+header{background:#1c3248}
+header .hlogo{font:700 34px/1 Calibri,Carlito,Arial,sans-serif;letter-spacing:-1px;color:#fff;text-decoration:none;margin-right:auto}
+header .bar nav a{color:#fff}
+header .sub{background:#16293b;border-top:1px solid #2c4a5e}
+header .sub .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-top:6px;padding-bottom:6px}
+header .sub .brand{font-size:18px;color:#fff;text-decoration:none;margin-right:auto}
+header .sub nav a{color:#d8e6eb;font-size:15px}
