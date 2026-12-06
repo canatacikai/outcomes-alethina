@@ -106,7 +106,7 @@ def render(src):
     for n,(t,ls) in enumerate(secs):
         out+=f'<section class="band b{n%3}"><div class="wrap"><h2>{inline(t)}</h2>{blocks(ls)}</div></section>'
     return meta,out
-BASE='https://outcomes.alethina.com'
+BASE='https://outcomesbasedfinance.org'
 INDEXABLE=False  # set True at launch, after Can authorizes publication
 KEYS={'/':'outcomes-based finance, outcomes contracts, payment by results, impact-linked finance, innovative finance, outcomes funds, outcomes partnerships, grant makers, Alethina Impact',
 '/public/':'outcomes-based contracts, payment by results, outcomes-based finance, paying for outcomes, public procurement, social impact incentives, impact-linked finance, municipalities',
@@ -133,5 +133,5 @@ urls=['/','/public/','/philanthropy/','/workshops/','/request/']
 (D/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{u}</loc></url>' for u in urls)+'</urlset>')
 (D/'robots.txt').write_text(('User-agent: *\nAllow: /\n' if INDEXABLE else 'User-agent: *\nDisallow: /\n')+f'Sitemap: {BASE}/sitemap.xml\n')
 (D/'style.css').write_text((R/'style.css').read_text())
-(D/'CNAME').write_text('outcomes.alethina.com\n');(D/'.nojekyll').write_text('')
+(D/'CNAME').write_text('outcomesbasedfinance.org\n');(D/'.nojekyll').write_text('')
 print('built')
