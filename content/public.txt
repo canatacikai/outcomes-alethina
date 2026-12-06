@@ -23,7 +23,7 @@ Each route is an instrument. Which one fits depends on the problem, so diagnose 
 Conventional procurement with clear outcomes in the specification is often the right answer. Evidence on results is mixed, each instrument adds verification cost, and the rules that allow them differ by country.
 
 ## Where this does not fit
-Outcomes cannot be measured at reasonable cost, the method is already known to work, or providers cannot influence the result. Rules differ by country, and nothing here is legal advice.
+Outcomes cannot be measured at reasonable cost, the method is already known to work, or providers cannot influence the result.
 
 ## Work through it with your team
 A workshop takes one real problem from outcome to a draft commissioning brief. Formats run from a two-hour leadership briefing to a one-day team workshop. Fees depend on scope and are agreed before any session.
