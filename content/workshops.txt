@@ -20,7 +20,7 @@ A workshop is built around one real project per team. Depending on the starting 
 We agree the level and the format with you before the workshop. Sessions mix short inputs with hands-on work on your project. Formats run from a two-hour leadership briefing to a one-day or multi-day team workshop, for one organization or a cohort of organizations. Public entities and grant makers can join. Fees depend on scope and are agreed before any session. A funder can also support a workshop for authorities it works with.
 
 ## Where this approach comes from
-The workshops draw on structures we have designed with governments, development institutions and funders. Selected experience:
+The workshops draw on structures we have designed with governments, development institutions and funders.
 
 ::experience
 

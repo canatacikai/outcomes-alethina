@@ -47,6 +47,10 @@ def blocks(lines):
             while i<len(lines) and re.match(r'\d\. ',lines[i]): items.append(lines[i][3:]);i+=1
             out.append('<ol class="steps">'+''.join('<li>'+re.sub(r'^<b>(.+?)\.?</b>\s*',r'<h3>\1</h3><p>',inline(x))+'</p></li>' for x in items)+'</ol>');continue
         if l.startswith('> '): out.append(f'<blockquote>{inline(l[2:])}</blockquote>')
+        elif l.startswith('route: '):
+            rs=[]
+            while i<len(lines) and lines[i].startswith('route: '): rs.append([x.strip() for x in lines[i][7:].split('|')]);i+=1
+            out.append('<div class="routes">'+''.join(f'<div class="route"><div class="rh"><span class="rtag">{inline(g)}</span><h3>{inline(t)}</h3></div><div class="rb"><p>{inline(d)}</p><div class="rsec"><span class="rl">Best fit</span><p>{inline(b)}</p></div><div class="rsec"><span class="rl">Example</span><p>{inline(e)}</p></div></div></div>' for t,g,d,b,e in rs)+'</div>');continue
         elif l.strip()=='::experience': out.append(experience_html())
         elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
         elif l.strip():
@@ -61,12 +65,12 @@ def choice(lines):
         cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Grant makers"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
     return f'<div class="choices">{cards}</div>'
 EXPERIENCE=[
-('World Bank','world-bank','Worked alongside the World Bank team on the Cities Support Programme from 2022. Supported the World Bank in designing impact-linked finance and quasi-equity solutions in Egypt.'),
+('World Bank','world-bank','Supported the World Bank in designing impact-linked finance (ILF) and quasi-equity solutions in Egypt, working alongside its project team.'),
 ('National Treasury of South Africa','national-treasury','Supported its Cities Support Programme since 2022, helping metropolitan municipalities use impact investing and innovative finance.'),
-('City of eThekwini','ethekwini',"Initiated and supported the design and structuring of South Africa's first municipal outcomes-based contract, including the outcomes framework, rate card and transaction preparation."),
-('Istanbul Development Agency','istka','Advised the outcome payer on the \u0130stanbul Kodluyor social impact bond, launched in August 2023.'),
-("T\u00fcrkiye Ministry of Technology and Industry",'moit','Supported integrating innovative finance and impact investment models into the social entrepreneurship ecosystem, within the SEECO project with the World Bank.'),
-('Roots of Impact','roots-of-impact','Supported an assessment of expanding impact-linked finance in Colombia, Ecuador and Peru.'),
+('City of eThekwini','ethekwini',"Initiated and supported the design and structuring of South Africa's first municipal outcomes-based contract, from outcomes framework to rate card."),
+('Istanbul Development Agency','istka',"Advised the outcome payer on \u0130stanbul Kodluyor, the country's first impact bond, launched in August 2023, including negotiations with its investor."),
+("T\u00fcrkiye Ministry of Technology and Industry",'moit',"Supported integrating innovative finance and impact investment models into the country's social entrepreneurship ecosystem."),
+('WWF T\u00fcrkiye','wwf-turkiye','Worked on structuring outcomes-based funding for nature-based solutions, including the conservation and restoration of seagrass meadows.'),
 ]
 def experience_html():
     import os
@@ -77,7 +81,7 @@ def experience_html():
             if os.path.exists(D/'logos'/f'{slug}.{ext}'): logo=f'<img class="xlogo" src="/logos/{slug}.{ext}" alt="{html.escape(n)}" loading="lazy">';break
         head=logo or f'<span class="xname">{html.escape(n)}</span>'
         cards+=f'<div class="xcard">{head}<h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></div>' if logo else f'<div class="xcard">{head}<p>{html.escape(t)}</p></div>'
-    return f'<div class="xgrid">{cards}</div><p class="xmore"><a href="https://www.alethina.com/approach-work">See our full approach and work on alethina.com</a></p>'
+    return f'<div class="xgrid">{cards}</div><p class="xmore"><a href="https://www.alethina.com/approach-work">Select references and our approach</a></p>'
 def render(src):
     head,body=src.read_text().split('\n---\n',1)
     meta=dict(l.split(': ',1) for l in head.splitlines())

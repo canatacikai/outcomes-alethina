@@ -20,7 +20,7 @@ Public entities and grant makers face the same problem: money flows to activitie
 3. **Structure the financing.** Design the contract, measurement and payment structure that fits the problem. Public entities engage investors and funders to finance delivery. Grant makers act as social investors, recycling capital through outcomes-based contracts, or as outcome funders. Only after the problem is clear.
 
 ## Built on practice
-This approach has developed through years of advisory work on outcomes-based structures with public bodies, development institutions and funders. Selected experience:
+This approach has developed through years of advisory work on outcomes-based structures with public bodies, development institutions and funders.
 
 ::experience
 
