@@ -19,6 +19,11 @@ Public entities and grant makers face the same problem: money flows to activitie
 2. **Compare routes.** Public entities can buy conventionally, manage for outcomes, or link payment to outcomes. Grant makers can keep granting, invest in providers that deliver outcomes, or pay for outcomes directly. Conventional procurement and plain grants are often the right answer.
 3. **Structure the financing.** Design the contract, measurement and payment structure that fits the problem. Public entities engage investors and funders to finance delivery. Grant makers act as social investors, recycling capital through outcomes-based contracts, or as outcome funders. Only after the problem is clear.
 
+## Built on practice
+This approach has developed through years of advisory work on outcomes-based structures with public bodies, development institutions and funders. Selected experience:
+
+::experience
+
 ## Work through it with us
 Bring one real problem. We help you test which route fits it, and what a sensible next step looks like.
 

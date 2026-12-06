@@ -157,3 +157,12 @@ footer nav a{padding:0}
 /* call-to-action buttons: spacing */
 .cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
 .cta .btn,.cta .btn.ghost{margin:0}
+
+/* Experience */
+.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin:12px 0 8px}
+.xcard{background:#fff;border-radius:14px;padding:22px 24px;box-shadow:0 6px 20px rgba(19,49,68,.08);border-left:5px solid var(--accent)}
+.xcard:nth-child(3n+2){border-left-color:#8fb7c6}.xcard:nth-child(3n){border-left-color:var(--ink)}
+.xname{display:block;font:400 21px/1.2 Georgia,"Times New Roman",serif;color:var(--ink);margin-bottom:8px}
+.xlogo{display:block;height:44px;max-width:180px;object-fit:contain;object-position:left;margin-bottom:10px}
+.xcard h3{font-size:18px;margin:0 0 6px}.xcard p{margin:0;font-size:16px;line-height:1.55}
+.xmore{margin-top:18px}.xmore a{font-weight:700;color:var(--ink)}

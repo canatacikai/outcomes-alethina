@@ -47,6 +47,7 @@ def blocks(lines):
             while i<len(lines) and re.match(r'\d\. ',lines[i]): items.append(lines[i][3:]);i+=1
             out.append('<ol class="steps">'+''.join('<li>'+re.sub(r'^<b>(.+?)\.?</b>\s*',r'<h3>\1</h3><p>',inline(x))+'</p></li>' for x in items)+'</ol>');continue
         if l.startswith('> '): out.append(f'<blockquote>{inline(l[2:])}</blockquote>')
+        elif l.strip()=='::experience': out.append(experience_html())
         elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
         elif l.strip():
             if l.startswith('[') and ('{button}' in l or '{button2}' in l): out.append(f'<p class="cta">{inline(l)}</p>')
@@ -59,6 +60,24 @@ def choice(lines):
         k,t,d,v,u=[x.strip() for x in line.split('|')]
         cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Grant makers"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
     return f'<div class="choices">{cards}</div>'
+EXPERIENCE=[
+('World Bank','world-bank','Worked alongside the World Bank team on the Cities Support Programme from 2022. Supported the World Bank in designing impact-linked finance and quasi-equity solutions in Egypt.'),
+('National Treasury of South Africa','national-treasury','Supported its Cities Support Programme since 2022, helping metropolitan municipalities use impact investing and innovative finance.'),
+('City of eThekwini','ethekwini',"Initiated and supported the design and structuring of South Africa's first municipal outcomes-based contract, including the outcomes framework, rate card and transaction preparation."),
+('Istanbul Development Agency','istka','Advised the outcome payer on the \u0130stanbul Kodluyor social impact bond, launched in August 2023.'),
+("T\u00fcrkiye Ministry of Technology and Industry",'moit','Supported integrating innovative finance and impact investment models into the social entrepreneurship ecosystem, within the SEECO project with the World Bank.'),
+('Roots of Impact','roots-of-impact','Supported an assessment of expanding impact-linked finance in Colombia, Ecuador and Peru.'),
+]
+def experience_html():
+    import os
+    cards=''
+    for n,slug,t in EXPERIENCE:
+        logo=''
+        for ext in ('svg','png'):
+            if os.path.exists(D/'logos'/f'{slug}.{ext}'): logo=f'<img class="xlogo" src="/logos/{slug}.{ext}" alt="{html.escape(n)}" loading="lazy">';break
+        head=logo or f'<span class="xname">{html.escape(n)}</span>'
+        cards+=f'<div class="xcard">{head}<h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></div>' if logo else f'<div class="xcard">{head}<p>{html.escape(t)}</p></div>'
+    return f'<div class="xgrid">{cards}</div><p class="xmore"><a href="https://www.alethina.com/approach-work">See our full approach and work on alethina.com</a></p>'
 def render(src):
     head,body=src.read_text().split('\n---\n',1)
     meta=dict(l.split(': ',1) for l in head.splitlines())
