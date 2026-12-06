@@ -1,5 +1,5 @@
 title: A peek into our hands-on workshops
-description: Tailored workshops where participants build market-ready projects and structures for outcomes-based commissioning, from the basics to accelerating a stalled project.
+description: Tailored workshops where participants build market-ready projects and structures for outcomes-based finance, from the basics to accelerating a stalled project.
 ---
 # A peek into our hands-on workshops
 Every workshop is tailored to the participants and the problem. Teams work on a real project and leave with the pieces of a structure they can take to funders, providers and investors.

@@ -1,5 +1,5 @@
 title: Request a conversation
-description: Request a workshop or a conversation with Alethina Impact on outcomes-based commissioning for a public entity or a grant maker.
+description: Request a workshop or a conversation with Alethina Impact on outcomes-based finance for a public entity or a grant maker.
 ---
 # Request a workshop or a conversation
 Tell us which description fits you and the outcome you want to work on. Send a short email and we will reply.
@@ -12,4 +12,4 @@ Tell us which description fits you and the outcome you want to work on. Send a s
 ## Ready when you are
 A short email is enough. We will reply with questions or a proposed next step.
 
-[Email us](mailto:impact@alethina.com?subject=Commissioner%27s%20Pathway%20request){button}
+[Email us](mailto:impact@alethina.com?subject=Pathway%20to%20Outcomes-Based%20Finance%20request){button}

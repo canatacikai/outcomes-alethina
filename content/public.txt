@@ -1,8 +1,8 @@
 title: For public entities
-description: How public entities can move from paying for inputs to commissioning outcomes: outcomes-based contracts, payment by results and impact-linked finance, with a route for each problem.
+description: How public entities can move from paying for inputs to paying for outcomes: outcomes-based contracts, payment by results and impact-linked finance, with a route for each problem.
 ---
-# From paying for inputs to commissioning outcomes
-Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Commissioning for outcomes starts from the change you want and pays for progress toward it.
+# From paying for inputs to paying for outcomes
+Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Paying for outcomes starts from the change you want and pays for progress toward it.
 ::diagram shift
 
 ## What changes for your organization
@@ -28,6 +28,6 @@ Conventional procurement with clear outcomes in the specification is often the r
 Outcomes cannot be measured at reasonable cost, the method is already known to work, or providers cannot influence the result.
 
 ## Work through it with your team
-The approach comes from our work with governments and development institutions. [See our experience](https://www.alethina.com/approach-work). A workshop takes one real problem from outcome to a draft commissioning brief. Formats run from a two-hour leadership briefing to a one-day team workshop. Fees depend on scope and are agreed before any session.
+The approach comes from our work with governments and development institutions. [See our experience](https://www.alethina.com/approach-work). A workshop takes one real problem from outcome to a draft outcomes brief. Formats run from a two-hour leadership briefing to a one-day team workshop. Fees depend on scope and are agreed before any session.
 
 [Request a workshop](/request/?audience=public){button} [See how the workshops work](/workshops/){button2}
