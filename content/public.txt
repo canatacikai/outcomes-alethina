@@ -10,8 +10,10 @@ Most public budgets pay for inputs and activities: staff, supplies, hours, proje
 - **Working capital for providers.** An outcomes-based contract can give providers and their financers the certainty to raise working capital against it. Whether this is allowed depends on your country's rules.
 - **A better fit for complex problems.** Problems such as youth unemployment or water loss need several actors to share one result. A single outcome gives them a reason to coordinate.
 
-## An illustration
-> Invented example, for illustration only. A city loses much of its treated water before it reaches homes. Instead of buying repair hours, the city sets one outcome: less water lost in two pilot zones, measured by night flow before and after and checked by an independent engineer. Providers choose their own methods. Payment follows verified reduction.
+## Two ways it can work
+> A city loses much of its treated water before it reaches homes. Instead of buying repair hours, the city sets one outcome: less water lost in two pilot zones, measured by night flow before and after and checked by an independent engineer. Providers choose their own methods. Payment follows verified reduction.
+
+> A region has many young people who are out of work and outside training. Instead of funding training places, the authority sets one outcome: young people placed in a job who are still working six months later, with a higher payment for those furthest from the labor market. Providers choose their own methods, such as mentoring, employer links or practical training. An independent verifier checks employment records before each payment.
 
 ## Three routes, one starting point
 Each route is an instrument. Which one fits depends on the problem, so diagnose the problem first.

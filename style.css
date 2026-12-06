@@ -153,3 +153,7 @@ footer nav a{padding:0}
 .btn.ghost:hover{background:#fff;color:var(--ink)}
 .cta .btn{margin-bottom:10px}
 @media (max-width:520px){.btn.ghost{margin-left:0}}
+
+/* call-to-action buttons: spacing */
+.cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.cta .btn,.cta .btn.ghost{margin:0}
