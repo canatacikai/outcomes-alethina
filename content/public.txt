@@ -28,4 +28,4 @@ Outcomes cannot be measured at reasonable cost, the method is already known to w
 ## Work through it with your team
 A workshop takes one real problem from outcome to a draft commissioning brief. Formats run from a two-hour leadership briefing to a one-day team workshop. Fees depend on scope and are agreed before any session.
 
-[Request a workshop](/request/?audience=public){button}
+[Request a workshop](/request/?audience=public){button} [See how the workshops work](/workshops/){button2}

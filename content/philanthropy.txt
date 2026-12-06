@@ -24,4 +24,4 @@ Some work cannot be measured at reasonable cost, or serves too few people to sup
 ## Work through it with us
 Bring one real program. We help you test which route fits it.
 
-[Request a conversation](/request/?audience=philanthropy){button}
+[Request a conversation](/request/?audience=philanthropy){button} [See how the workshops work](/workshops/){button2}

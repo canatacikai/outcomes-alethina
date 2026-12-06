@@ -1,7 +1,7 @@
 import re,html,pathlib
 R=pathlib.Path(__file__).parent;C=R/'content';D=R/'docs'
 D.mkdir(exist_ok=True)
-NAV=[('/public/','Public entities'),('/philanthropy/','Grant makers'),('/request/','Request')]
+NAV=[('/public/','Public entities'),('/philanthropy/','Grant makers'),('/workshops/','Workshops'),('/request/','Request')]
 DISC="Alethina Impact wrote this program and sells related advisory services. Nothing here is legal, financial or procurement advice. Rules differ by country."
 def T(x,y,t,w='400',s=15,a='middle',f='#133144'):
     return f'<text x="{x}" y="{y}" text-anchor="{a}" font-size="{s}" font-weight="{w}" fill="{f}">{t}</text>'
@@ -28,6 +28,7 @@ def inline(t):
     t=html.escape(t,quote=False)
     t=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',t)
     t=re.sub(r'\[([^\]]+)\]\(([^)]+)\)\{button\}',r'<a class="btn" href="\2">\1</a>',t)
+    t=re.sub(r'\[([^\]]+)\]\(([^)]+)\)\{button2\}',r'<a class="btn ghost" href="\2">\1</a>',t)
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'<a href="\2">\1</a>',t)
 def blocks(lines):
     out=[];i=0
@@ -48,7 +49,7 @@ def blocks(lines):
         if l.startswith('> '): out.append(f'<blockquote>{inline(l[2:])}</blockquote>')
         elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
         elif l.strip():
-            if l.strip().endswith('{button}') and l.startswith('['): out.append(f'<p class="cta">{inline(l)}</p>')
+            if l.startswith('[') and ('{button}' in l or '{button2}' in l): out.append(f'<p class="cta">{inline(l)}</p>')
             else: out.append(f'<p>{inline(l)}</p>')
         i+=1
     return '\n'.join(out)
@@ -87,6 +88,7 @@ INDEXABLE=False  # set True at launch, after Can authorizes publication
 KEYS={'/':'outcomes-based commissioning, payment by results, outcomes-based contracts, impact-linked finance, outcomes funds, public sector commissioning, grant makers, Alethina Impact',
 '/public/':'outcomes-based contracts, payment by results, commissioning for outcomes, public procurement, social impact incentives, impact-linked finance, municipalities',
 '/philanthropy/':'outcome funder, recycle capital, recoverable grants, outcomes-based contracts, foundations, development agencies, NGOs, social investment',
+'/workshops/':'outcomes-based workshop, commissioning workshop, tailored workshop, project accelerator, co-creation, market-ready projects, outcomes funds, Alethina Impact',
 '/request/':'Alethina Impact, outcomes-based commissioning workshop, impact advisory, contact'}
 def head_meta(meta,url):
     import json
@@ -102,9 +104,9 @@ def page(meta,body,url='/',hero_home=False):
     nav=''.join(f'<a href="{u}">{n}</a>' for u,n in NAV)
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">{head_meta(meta,url)}<link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="flogo hlogo" href="https://www.alethina.com" aria-label="Alethina Impact home">Alethina</a><nav aria-label="Alethina site"><a href="https://www.alethina.com">Home</a><a href="https://www.alethina.com/about-us">About Us</a><a href="https://www.alethina.com/approach-work">Our Approach &amp; Work</a><a href="https://www.alethina.com/insights">Insights</a><a href="https://www.alethina.com/contact-us">Contact</a></nav></div><div class="sub"><div class="wrap"><a class="brand" href="/">Commissioner&rsquo;s Pathway</a><nav aria-label="Program">{nav}</nav></div></div></header><main id="main">{body}</main><footer><div class="wrap fgrid"><div class="fleft"><a class="flogo" href="https://www.alethina.com" aria-label="Alethina Impact">Alethina</a><p class="loc">Istanbul, T&uuml;rkiye<br>Lisbon, Portugal</p><p class="social"><a href="https://www.linkedin.com/company/alethina/" aria-label="Alethina on LinkedIn"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.74 2.63 4.74 6.05v5.9h-4v-5.23c0-1.25-.02-2.85-1.74-2.85-1.74 0-2 1.36-2 2.76v5.32h-4z"/></svg></a><a href="https://x.com/AlethinaImpact" aria-label="Alethina on X"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.1l-6.77 7.74L22 21h-6.24l-4.89-6.39L5.28 21h-3.1l7.24-8.28L1.75 3h6.4l4.42 5.84zm-1.09 16.15h1.72L7.17 4.76H5.33z"/></svg></a><a href="https://www.instagram.com/alethinaimpact" aria-label="Alethina on Instagram"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></p></div><nav aria-label="Alethina site"><a href="https://www.alethina.com">Home</a><a href="https://www.alethina.com/about-us">About Us</a><a href="https://www.alethina.com/approach-work">Our Approach &amp; Work</a><a href="https://www.alethina.com/insights">Insights</a><a href="https://www.alethina.com/contact-us">Contact</a><a href="https://www.alethina.com/legal-pages/privacy-policy">Privacy Policy</a></nav></div></footer></body></html>'''
 import shutil
-for name,path in [('home','index.html'),('public','public/index.html'),('philanthropy','philanthropy/index.html'),('request','request/index.html')]:
+for name,path in [('home','index.html'),('public','public/index.html'),('philanthropy','philanthropy/index.html'),('workshops','workshops/index.html'),('request','request/index.html')]:
     m,b=render(C/f'{name}.txt');p=D/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(page(m,b,'/'+path.replace('index.html','')))
-urls=['/','/public/','/philanthropy/','/request/']
+urls=['/','/public/','/philanthropy/','/workshops/','/request/']
 (D/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}{u}</loc></url>' for u in urls)+'</urlset>')
 (D/'robots.txt').write_text(('User-agent: *\nAllow: /\n' if INDEXABLE else 'User-agent: *\nDisallow: /\n')+f'Sitemap: {BASE}/sitemap.xml\n')
 (D/'style.css').write_text((R/'style.css').read_text())
