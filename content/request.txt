@@ -1,5 +1,5 @@
 title: Request a conversation
-description: Contact Alethina Impact about a workshop or a conversation.
+description: Request a workshop or a conversation with Alethina Impact on outcomes-based commissioning for a public entity or a grant maker.
 ---
 # Request a workshop or a conversation
 Tell us which description fits you and the outcome you want to work on. Send a short email and we will reply.

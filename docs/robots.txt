@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://outcomes.alethina.com/sitemap.xml

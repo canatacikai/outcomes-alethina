@@ -1,5 +1,5 @@
 title: For public entities
-description: From paying for inputs and activities to commissioning outcomes.
+description: How public entities can move from paying for inputs to commissioning outcomes: outcomes-based contracts, payment by results and impact-linked finance, with a route for each problem.
 ---
 # From paying for inputs to commissioning outcomes
 Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Commissioning for outcomes starts from the change you want and pays for progress toward it.
