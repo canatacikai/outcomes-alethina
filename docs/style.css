@@ -135,3 +135,15 @@ footer nav a{padding:0}
 .steps h3::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;background:var(--accent);box-shadow:0 0 0 1px var(--ink) inset;border-radius:2px}
 .steps li:not(:last-child)::after{display:none}
 .steps li:nth-child(n){background-image:none}
+
+/* Request panel */
+.band:has(.cta):not(:has(.steps)) .wrap{background:linear-gradient(135deg,var(--ink),#0e2433);color:#fff;border-radius:22px;padding:44px 40px;position:relative;overflow:hidden;box-shadow:0 14px 34px rgba(19,49,68,.22)}
+.band:has(.cta):not(:has(.steps)) .wrap::after{content:"";position:absolute;right:-70px;top:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(220,255,150,.35),rgba(220,255,150,0) 70%);pointer-events:none}
+.band:has(.cta):not(:has(.steps)) h2{color:#fff}
+.band:has(.cta):not(:has(.steps)) p{color:#e6eef2}
+.band:has(.cta):not(:has(.steps)) .btn{box-shadow:0 4px 0 rgba(220,255,150,.35);border-color:var(--accent)}
+.band:has(.cta):not(:has(.steps)) .btn:hover{background:#fff}
+.band:has(.cta):not(:has(.steps)) .cta+p{font-size:15px;margin-top:22px;opacity:.85}
+@media (max-width:820px){.band:has(.cta):not(:has(.steps)) .wrap{padding:32px 24px;border-radius:16px}}
+.band:has(.cta):not(:has(.steps)){padding-left:24px;padding-right:24px}.band:has(.cta):not(:has(.steps)) .wrap{max-width:1100px;margin:0 auto}
+.band:has(.cta):not(:has(.steps))::before,.band:has(.cta):not(:has(.steps))::after{display:none}

@@ -5,9 +5,12 @@ description: Request a workshop or a conversation with Alethina Impact on outcom
 Tell us which description fits you and the outcome you want to work on. Send a short email and we will reply.
 
 ## What to include
-- Your organization and country.
-- Whether you are a public entity or a grant maker (foundation, development agency or NGO).
-- The outcome you want to work on, in two or three sentences.
+1. **Who you are.** Your organization and country.
+2. **Your route.** Whether you are a public entity or a grant maker (foundation, development agency or NGO).
+3. **Your outcome.** The result you want to work on, in two or three sentences.
+
+## Ready when you are
+A short email is enough. We will reply with questions or a proposed next step.
 
 [Email us](mailto:impact@alethina.com?subject=Commissioner%27s%20Pathway%20request){button}
 
