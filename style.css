@@ -180,3 +180,5 @@ footer nav a{padding:0}
 .route .rb p{margin:0;font-size:16.5px;line-height:1.55}
 .route .rl{display:block;font:700 12px/1 Calibri,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);opacity:.6;margin-bottom:6px}
 .route .rsec{border-top:1px solid rgba(19,49,68,.14);padding-top:14px}
+
+header .hlogo{display:block;line-height:0}header .hlogo img{display:block;height:28px;width:auto;max-width:60vw}footer .flogo{display:block;line-height:0}footer .flogo img{display:block;height:29px;width:auto}
