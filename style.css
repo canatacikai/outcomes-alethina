@@ -134,3 +134,4 @@ footer nav a{padding:0}
 .steps h3{position:relative;font-size:24px;margin:0 0 14px;padding-bottom:14px}
 .steps h3::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;background:var(--accent);box-shadow:0 0 0 1px var(--ink) inset;border-radius:2px}
 .steps li:not(:last-child)::after{display:none}
+.steps li:nth-child(n){background-image:none}
