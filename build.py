@@ -65,7 +65,7 @@ def choice(lines):
         cards+=f'<a class="choice {k}" href="{u}"><span class="tag">{"Public sector" if k=="public" else "Grant makers"}</span><h2>{inline(t)}</h2><p>{inline(d)}</p><p class="v">{inline(v)}</p><span class="go">Enter this route <span aria-hidden="true">&rarr;</span></span></a>'
     return f'<div class="choices">{cards}</div>'
 EXPERIENCE=[
-('World Bank','world-bank','Supported the World Bank in designing impact-linked finance (ILF) and quasi-equity solutions in Egypt, working alongside its project team.'),
+('World Bank','world-bank','Supported the World Bank in a feasibility study on impact-linked finance (ILF) in Egypt, working alongside its project team.'),
 ('National Treasury of South Africa','national-treasury','Supported its Cities Support Programme since 2022, helping metropolitan municipalities use impact investing and innovative finance.'),
 ('City of eThekwini','ethekwini',"Initiated and supported the design and structuring of South Africa's first municipal outcomes-based contract, from outcomes framework to rate card."),
 ('Istanbul Development Agency','istka',"Advised the outcome payer on \u0130stanbul Kodluyor, the country's first impact bond, launched in August 2023, including negotiations with its investor."),
