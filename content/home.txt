@@ -2,7 +2,7 @@ title: Pathway to Outcomes-Based Finance by Alethina Impact
 description: Free guide from Alethina Impact for public entities and grant makers: define an outcome, compare payment routes and structure the financing to deliver more with limited budgets.
 ---
 # Pay for the outcomes you want, not the activities you fund
-Start with one real problem. Pathway to Outcomes-Based Finance takes you from that problem to a clear next step: a market-ready brief that public entities can use to engage investors and funders, a funding route for grant makers. Pick your route to begin.
+Outcomes-based financing ties payment to verified results instead of activities delivered. It suits problems where budgets are fixed, programs spend money without clear results, and providers have little reason to change what does not work. Start with one real problem. Pathway to Outcomes-Based Finance takes you from that problem to a clear next step: a market-ready brief that public entities can use to engage investors and funders, a funding route for grant makers. Pick your route to begin.
 
 ## choice
 public | I work for a public entity | A government, municipality or agency that buys goods and services. | Shift from paying for inputs and activities to paying for outcomes. | /public/
