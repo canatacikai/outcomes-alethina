@@ -226,3 +226,8 @@ body{overflow-wrap:break-word}
   header .sub .wrap{padding-top:2px;padding-bottom:6px}
   header .sub>.wrap>a:first-child,header .sub .wrap>a{display:inline-block;padding:8px 0}
 }
+
+/* Phone header: space above the logo row */
+@media (max-width:820px){
+  header .bar{padding-top:calc(env(safe-area-inset-top,0px) + 14px)}
+}
