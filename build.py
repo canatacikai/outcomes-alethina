@@ -107,7 +107,7 @@ def render(src):
         out+=f'<section class="band b{n%3}"><div class="wrap"><h2>{inline(t)}</h2>{blocks(ls)}</div></section>'
     return meta,out
 BASE='https://outcomesbasedfinance.org'
-INDEXABLE=False  # set True at launch, after Can authorizes publication
+INDEXABLE=True  # authorized by Can 2026-12-21
 KEYS={'/':'outcomes-based finance, outcomes contracts, payment by results, impact-linked finance, innovative finance, outcomes funds, outcomes partnerships, grant makers, Alethina Impact',
 '/public/':'outcomes-based contracts, payment by results, outcomes-based finance, paying for outcomes, public procurement, social impact incentives, impact-linked finance, municipalities',
 '/philanthropy/':'outcome funder, recycle capital, recoverable grants, outcomes-based contracts, foundations, development agencies, NGOs, social investment',
