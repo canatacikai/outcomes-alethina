@@ -17,12 +17,12 @@ def svg(label,body,h):
     return f'<svg class="diagram" viewBox="0 0 520 {h}" role="img" aria-label="{label}">{DEFS}{body}</svg>'
 DIAGRAMS={
 'shift':svg('Today money flows to inputs and activities. With outcomes-based contracts, payment follows the outcome.',
- T(10,26,'TODAY','700',13,'start','#D8E6EB')+box(10,40,140,64,'#1d4560','#D8E6EB',['Inputs','staff, supplies'],'#fff')+arrow(150,72,190,72)+box(190,40,140,64,'#1d4560','#D8E6EB',['Activities','hours, projects'],'#fff')+arrow(330,72,370,72,'#7f97a6')+box(370,40,140,64,'#133144','#7f97a6',['Outcomes','owned by no one'],'#b8c9d3')
- +T(10,162,'PAYING FOR OUTCOMES','700',13,'start','#D8E6EB')+box(10,176,200,76,'#DCFF96','#DCFF96',['Outcomes','defined and checked'])+arrow(210,214,270,214)+box(270,176,240,76,'#1d4560','#D8E6EB',['Payment follows','providers choose the method'],'#fff'),270),
+ T(10,26,'TODAY','700',13,'start','#D8E6EB')+box(10,40,140,64,'#1d4560','#D8E6EB',['Inputs','staff, supplies'],'#fff')+arrow(150,72,190,72)+box(190,40,140,64,'#1d4560','#D8E6EB',['Activities','hours, projects'],'#fff')+arrow(330,72,370,72,'#7f97a6')+box(370,40,140,64,'#133144','#7f97a6',['Outcomes','not rewarded'],'#b8c9d3')
+ +T(10,162,'PAYING FOR OUTCOMES','700',13,'start','#D8E6EB')+box(10,176,200,76,'#DCFF96','#DCFF96',['Outcomes','defined and verified'])+arrow(210,214,270,214)+box(270,176,240,76,'#1d4560','#D8E6EB',['Payment follows','providers choose the method'],'#fff'),270),
 'recycle':svg('Capital finances a delivery organization. Outcomes are achieved. An outcome funder pays. Capital returns and is used again.',
  box(10,20,200,70,'#1d4560','#D8E6EB',['Your capital','finances delivery'],'#fff')+arrow(210,55,300,55)+box(300,20,210,70,'#1d4560','#D8E6EB',['Delivery partners','work toward outcomes'],'#fff')
- +arrow(405,90,405,150)+box(300,150,210,70,'#DCFF96','#DCFF96',['Outcomes achieved','and checked'])+arrow(300,185,210,185)
- +box(10,150,200,70,'#1d4560','#D8E6EB',['Outcome funder','pays for results'],'#fff')+arrow(110,150,110,95)
+ +arrow(405,90,405,150)+box(300,150,210,70,'#DCFF96','#DCFF96',['Outcomes achieved','and verified'])+arrow(300,185,210,185)
+ +box(10,150,200,70,'#1d4560','#D8E6EB',['Outcome funder','pays for outcomes'],'#fff')+arrow(110,150,110,95)
  +T(260,262,'Repaid capital can be used again','400',14,'middle','#D8E6EB'),280)}
 def inline(t):
     t=html.escape(t,quote=False)
@@ -51,6 +51,7 @@ def blocks(lines):
             rs=[]
             while i<len(lines) and lines[i].startswith('route: '): rs.append([x.strip() for x in lines[i][7:].split('|')]);i+=1
             out.append('<div class="routes">'+''.join(f'<div class="route"><div class="rh"><span class="rtag">{inline(g)}</span><h3>{inline(t)}</h3></div><div class="rb"><p>{inline(d)}</p><div class="rsec"><span class="rl">Best fit</span><p>{inline(b)}</p></div><div class="rsec"><span class="rl">Example</span><p>{inline(e)}</p></div></div></div>' for t,g,d,b,e in rs)+'</div>');continue
+        elif l.strip()=='::form': out.append(FORM)
         elif l.strip()=='::experience': out.append(experience_html())
         elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
         elif l.strip():
@@ -82,6 +83,19 @@ def experience_html():
         head=logo or f'<span class="xname">{html.escape(n)}</span>'
         cards+=f'<div class="xcard">{head}<h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></div>' if logo else f'<div class="xcard">{head}<p>{html.escape(t)}</p></div>'
     return f'<div class="xgrid">{cards}</div><p class="xmore"><a href="https://www.alethina.com/approach-work">Select references and our approach</a></p>'
+# the form posts to the /contact address of the course site (repository pathway-program), which emails it to Alethina and stores nothing
+FORM='''<form class="req" method="post" action="https://learn.outcomesbasedfinance.org/contact">
+<div class="two"><p><label for="e">Your email address</label><input type="email" id="e" name="email" required maxlength="120" autocomplete="email"></p>
+<p><label for="o">Organization</label><input type="text" id="o" name="org" required maxlength="140" autocomplete="organization"></p>
+<p><label for="c">Country</label><input type="text" id="c" name="country" required maxlength="60" autocomplete="country-name"></p>
+<p><label for="w">You work for</label><select id="w" name="who" required><option value="">Choose one</option><option>A public entity</option><option>A foundation, development agency or NGO that makes grants</option><option>Another organization</option></select></p></div>
+<fieldset><legend>What would you like</legend><label><input type="radio" name="want" value="A conversation" checked> A conversation</label><label><input type="radio" name="want" value="A workshop"> A workshop</label></fieldset>
+<p><label for="t">The outcome you want to work on</label><span class="hint" id="h">Two or three sentences are enough. For example: fewer young people out of work in our city.</span><textarea id="t" name="outcome" rows="5" required maxlength="1500" aria-describedby="h"></textarea></p>
+<p class="hp" aria-hidden="true"><label for="x">Leave this empty</label><input type="text" id="x" name="website" tabindex="-1" autocomplete="off"></p>
+<button class="btn">Send my request</button>
+<p class="hint">We use these details only to answer you. <a href="https://learn.outcomesbasedfinance.org/privacy">Privacy notice</a> (<a href="https://learn.outcomesbasedfinance.org/kvkk" lang="tr" hreflang="tr">Türkçe</a>)</p>
+<p class="hint">You can also write to <a href="mailto:impact@alethina.com">impact@alethina.com</a>.</p></form>
+<script>(function(){var a=new URLSearchParams(location.search).get('audience'),w=document.getElementById('w');if(a==='public')w.selectedIndex=1;if(a==='philanthropy')w.selectedIndex=2;if(a==='workshop')document.querySelector('[name=want][value="A workshop"]').checked=true})()</script>'''
 def render(src):
     head,body=src.read_text().split('\n---\n',1)
     meta=dict(l.split(': ',1) for l in head.splitlines())
@@ -104,7 +118,9 @@ def render(src):
     if ch: out+=f'<div class="wrap">{ch}</div>'
     out+='</section>'
     for n,(t,ls) in enumerate(secs):
-        out+=f'<section class="band b{n%3}"><div class="wrap"><h2>{inline(t)}</h2>{blocks(ls)}</div></section>'
+        m=re.search(r' \{(white|blue|green)\}$',t);k={'white':0,'blue':1,'green':2}[m[1]] if m else n%3
+        if m: t=t[:m.start()]
+        out+=f'<section class="band b{k}"><div class="wrap"><h2>{inline(t)}</h2>{blocks(ls)}</div></section>'
     return meta,out
 BASE='https://outcomesbasedfinance.org'
 INDEXABLE=True  # authorized by Can 2026-12-21

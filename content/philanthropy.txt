@@ -2,26 +2,26 @@ title: For grant makers
 description: For foundations, development agencies and NGOs that make grants: recycle capital through outcomes-based contracts, or become an outcome funder.
 ---
 # Three ways to pursue the same outcomes
-This page is for foundations, development agencies and NGOs that make grants. You can keep making grants, or use your funds in one of two other ways. Each fits different situations. Whether you may be repaid, or pay on results, depends on your own governing rules.
+This page is for foundations, development agencies and NGOs that make grants. You can keep making grants, or use your funds in one of two other ways. Each fits different situations. Whether you may be repaid, or pay on outcomes, depends on your own governing rules.
 ::diagram recycle
 
-## Route 1: Recycle capital instead of granting it
-You finance an organization that delivers outcomes. It signs an outcomes-based contract with an outcome funder, or joins a social outcomes partnership. When outcomes are achieved, you are repaid and can use the capital again. The outcomes are the same as with a grant.
+## Recycle your capital {white}
+You finance an organization that delivers outcomes. It signs an outcomes-based contract with an outcome funder, or joins a social outcomes partnership. When outcomes are achieved, you are repaid and can use the capital again.
 
-Repayment depends on results, so you can lose some or all of the capital, and an outcome funder must exist.
+Repayment depends on outcomes, so you can lose some or all of the capital, and an outcome funder must exist.
 
-## Route 2: Become the outcome funder
-You stay in grant making. Instead of funding separate services, you fund a partnership that owns the outcome you want, and you pay only when outcomes are achieved. Delivery risk moves to the partnership. You need a way to measure and verify results.
+## Become an outcome funder {blue}
+You stay in grant making. Instead of funding separate services, you fund a partnership that owns the outcome you want, and you pay only when outcomes are achieved. Delivery risk moves to the partnership. You need a way to measure and verify outcomes.
 
-## Route 3: Keep grants where they fit
+## Keep the grant {green}
 Some work cannot be measured at reasonable cost, or serves too few people to support a contract. A grant remains the right tool there.
 
-## Compare the routes
-- **Recycle capital.** Capital returns when outcomes are met. Fits where an outcome funder exists or can be found.
-- **Outcome funder.** You pay only for outcomes. Fits where one partnership can own the result.
-- **Grant.** No repayment and no verification burden. Fits where outcomes are hard to measure.
+## The three roles compared {white}
+- **Recycle your capital.** Capital returns when outcomes are met. Fits where an outcome funder exists or can be found.
+- **Become an outcome funder.** You pay only for outcomes. Fits where one partnership can own the outcome.
+- **Keep the grant.** No repayment and no verification burden. Fits where outcomes are hard to measure.
 
-## Work through it with us
-The approach comes from our work with governments, development institutions and funders. [See our experience](https://www.alethina.com/approach-work). Bring one real program. We help you test which route fits it.
+## Not sure where to start {blue}
+Bring one of your own programs. We help you test which role fits it: recycling capital, funding the outcome, or keeping the grant.
 
 [Request a conversation](/request/?audience=philanthropy){button} [See how the workshops work](/workshops/){button2}

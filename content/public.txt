@@ -1,38 +1,44 @@
 title: For public entities
-description: How public entities can move from paying for inputs to paying for outcomes: outcomes-based contracts, payment by results and impact-linked finance, with a route for each problem.
+description: How public entities can move from paying for inputs to paying for outcomes: outcomes-based contracts, payments for results and impact-linked finance.
 ---
 # From paying for inputs to paying for outcomes
 Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Paying for outcomes starts from the change you want and pays for progress toward it.
 ::diagram shift
 
-## Free online course
+## Free online course {white}
 Learn how to pay for outcomes, one step at a time. Six short modules take you through a real problem of your own. You finish with a brief for your manager and a roadmap for what to do next. Officials with a government email address receive a link right after they request access.
 
 [Request free access](https://learn.outcomesbasedfinance.org/){button}
 
-## What changes for your organization
+## What changes for your organization {blue}
 - **More efficiency.** Providers can adjust the method. Payment follows what is achieved, so money moves toward what works.
 - **Working capital for providers.** An outcomes-based contract can give providers and their financers the certainty to raise working capital against it. Whether this is allowed depends on your country's rules.
-- **A better fit for complex problems.** Problems such as youth unemployment or water loss need several actors to share one result. A single outcome gives them a reason to coordinate.
+- **A better fit for complex problems.** Problems such as youth unemployment or water loss need several actors to share one outcome. A single outcome gives them a reason to coordinate.
 
-## Two ways it can work
-> A city loses much of its treated water before it reaches homes. Instead of buying repair hours, the city sets one outcome: less water lost in two pilot zones, measured by night flow before and after and checked by an independent engineer. Providers choose their own methods. Payment follows verified reduction.
+## Examples from three countries {green}
+- **Istanbul Kodluyor, Türkiye.** An outcomes-based contract for employment. The Istanbul Development Agency paid for employment outcomes, and private investors funded delivery. Alethina Impact advised the agency. [Government Outcomes Lab](https://golab.bsg.ox.ac.uk/knowledge-bank/indigo/impact-bond-dataset-v2/INDIGO-POJ-0302/)
+- **Jobs Boost, South Africa.** A fund that pays as young people move into work: 20 percent on enrollment, 40 percent on placement in a quality job, 20 percent after three months and 20 percent after six. An outcomes auditor confirms each step. [Jobs Boost](https://jobsboost.org.za/)
+- **Pay-for-Results Committee, Bogotá, Colombia.** Five city secretariats sit on a committee that can approve projects of up to 18 months, beyond the yearly budget cycle. [City of Bogotá](https://bogota.gov.co/en/node/246736)
 
-> A region has many young people who are out of work and outside training. Instead of funding training places, the authority sets one outcome: young people placed in a job who are still working six months later, with a higher payment for those furthest from the labor market. Providers choose their own methods, such as mentoring, employer links or practical training. An independent verifier checks employment records before each payment.
+## Three models that link payment to outcomes {white}
+Each model works best in different conditions. Be clear about the problem first. That tells you which one fits, if any.
 
-## Three routes, one starting point
-Each route is an instrument. Which one fits depends on the problem, so diagnose the problem first.
-
-route: Outcomes-based contracts | Full payment linked to outcomes | You contract a provider or a partnership and link the full payment, not a share of it, to verified outcomes. The provider chooses the method and you manage performance during delivery. Investors may finance upfront costs where your rules allow. | Solutions that need little or no capital expenditure and depend on coordinated delivery by several partners with a flexible approach. The costs are measurement, verification and contract management. | Employment of disadvantaged youth, or clearing alien invasive plant species.
-route: Payment by results | A fixed price per verified result | You pay an agreed price for each verified result, after it is achieved. The provider carries delivery risk and the upfront cost until you pay. It is also how many funders pay governments, so a public entity can be the payer or the one paid. | Results you can count and price, where delivery needs some capital expenditure, such as pipes, meters or equipment. | Reducing water losses.
+route: Outcomes-based contracts | Full payment linked to outcomes | You contract a provider or a partnership and link the full payment, not a share of it, to verified outcomes. The provider chooses the method and you manage performance during delivery. Investors may finance upfront costs where your rules allow. | Solutions that need little or no capital expenditure and depend on coordinated delivery by several partners with a flexible approach. | Employment of disadvantaged youth, or clearing alien invasive plant species.
+route: Payments for results | Part fixed, part linked to outcomes | You pay a fixed part for what has to be built or bought, and a further part for verified outcomes. The provider carries the risk on the second part. It is also how many funders pay governments, so a public entity can be the payer or the one paid. | Outcomes you can count and price, where delivery needs some capital expenditure, such as pipes, meters or equipment. | Reducing water losses.
 route: Impact-linked finance (ILF) | Rewards for more impact | Gives existing solution providers an incentive to broaden and deepen their impact where it is most needed. Their financing terms, such as a lower interest rate or a reduced repayment, improve when they meet agreed impact targets. A funder or the public entity usually pays the reward. | Providers and enterprises that already deliver a solution and need financing, where you want to steer their reach without contracting them directly. | Financial or digital inclusion.
 
-Conventional procurement with clear outcomes in the specification is often the right answer. Evidence on results is mixed, each instrument adds verification cost, and the rules that allow them differ by country.
+## When it fits, and when it does not {blue}
+The main requirement is an outcome that can be measured and verified. Everyone agrees in advance what it is, how it is measured and who verifies it. You also need:
+- **A clear link to the service.** You can show that the change came from the work you paid for, not from other programs or from what would have happened anyway.
+- **A clear target group.** You can say exactly who the outcomes are for, such as young people out of work for six months or more, and reach enough of them.
+- **Enough time and data.** The outcome can be seen within the contract period, ideally from data that already exists, at a cost that is reasonable for the size of the project.
+- **The right incentives.** Payment rewards the outcome you actually want, not what is easiest to count.
 
-## Where this does not fit
-Outcomes cannot be measured at reasonable cost, the method is already known to work, or providers cannot influence the result.
+It is a poor fit when outcomes cannot be measured at reasonable cost, when the method can be fixed in advance and keeps working, or when providers cannot influence the outcome. In those cases, conventional procurement with clear outcomes in the specification is often the better choice.
 
-## Work through it with your team
-The approach comes from our work with governments and development institutions. [See our experience](https://www.alethina.com/approach-work). A workshop takes one real problem from outcome to a draft outcomes brief. Formats run from a two-hour leadership briefing to a one-day team workshop. Fees depend on scope and are agreed before any session.
+Evidence on these models is mixed. Each one adds verification cost, and the rules that allow them differ by country.
 
-[Request a workshop](/request/?audience=public){button} [See how the workshops work](/workshops/){button2}
+## Not sure where to start {white}
+Bring one real problem and your team. A workshop helps you compare the options, from a two-hour leadership briefing to a one-day session. Fees depend on scope and are agreed before any session.
+
+[Request a workshop](/request/?audience=workshop){button} [See how the workshops work](/workshops/){button2}

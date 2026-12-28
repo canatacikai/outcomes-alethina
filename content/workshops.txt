@@ -4,27 +4,27 @@ description: Tailored workshops where participants build market-ready projects a
 # A peek into our hands-on workshops
 Every workshop is tailored to the participants and the problem. Teams work on a real project and leave with the pieces of a structure they can take to funders, providers and investors.
 
-## Start where you are
-- **Start with the basics.** For teams new to outcomes-based approaches. We cover the main structures, including outcomes-based contracts, payment by results, outcomes funds, impact-linked finance and recoverable grants, and when each one fits.
-- **Design and co-create.** For teams with a project idea. We build it together: the outcome, who benefits, the baseline, how results are measured and verified, how payment works and who carries which risk.
+## Start where you are {white}
+- **Start with the basics.** For teams new to outcomes-based approaches. We cover the main structures, including outcomes-based contracts, payments for results, outcomes funds, impact-linked finance and recoverable grants, and when each one fits.
+- **Design and co-create.** For teams with a project idea. We build it together: the outcome, who benefits, the baseline, how outcomes are measured and verified, how payment works and who carries which risk.
 - **Accelerate a stalled project.** For teams with a project that has stopped moving. We work with the team to identify the right structure, engage social investors and outcome funders, and move the project toward financial close.
 
-## What participants build
+## What participants build {blue}
 A workshop is built around one real project per team. Depending on the starting point, participants produce:
 - A problem statement and the outcome they answer for.
 - Eligibility, a baseline and a measurement and verification plan.
 - A comparison of structures, with risks, costs and a budget note.
 - Questions for legal and finance teams, and a plan for approaching providers, funders and investors.
 
-## How it runs
+## How it runs {green}
 We agree the level and the format with you before the workshop. Sessions mix short inputs with hands-on work on your project. Formats run from a two-hour leadership briefing to a one-day or multi-day team workshop, for one organization or a cohort of organizations. Public entities and grant makers can join. Fees depend on scope and are agreed before any session. A funder can also support a workshop for authorities it works with.
 
-## Where this approach comes from
-The workshops draw on structures we have designed with governments, development institutions and funders.
+## Where this approach comes from {white}
+The workshops draw on our advisory work with governments, development institutions and funders.
 
 ::experience
 
-## Tell us where you are starting
-Share your project and your team's experience with outcomes-based approaches. We will propose a format.
+## Plan a workshop {blue}
+Tell us about your team and what you would like to work on. We will suggest a format, from a two-hour briefing to a multi-day session.
 
 [Request a workshop](/request/?audience=workshop){button}
