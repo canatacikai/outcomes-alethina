@@ -1,7 +1,7 @@
 import re,html,pathlib
 R=pathlib.Path(__file__).parent;C=R/'content';D=R/'docs'
 D.mkdir(exist_ok=True)
-NAV=[('/public/','Public entities'),('/philanthropy/','Grant makers'),('/workshops/','Workshops'),('/request/','Request')]
+NAV=[('https://learn.outcomesbasedfinance.org/','Free online course'),('/public/','Public entities'),('/philanthropy/','Grant makers'),('/workshops/','Workshops'),('/request/','Request')]
 DISC="Alethina Impact wrote this program and sells related advisory services. Nothing here is legal, financial or procurement advice. Rules differ by country."
 def T(x,y,t,w='400',s=15,a='middle',f='#133144'):
     return f'<text x="{x}" y="{y}" text-anchor="{a}" font-size="{s}" font-weight="{w}" fill="{f}">{t}</text>'

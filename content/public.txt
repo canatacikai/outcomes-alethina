@@ -5,6 +5,11 @@ description: How public entities can move from paying for inputs to paying for o
 Most public budgets pay for inputs and activities: staff, supplies, hours, projects. Paying for outcomes starts from the change you want and pays for progress toward it.
 ::diagram shift
 
+## Free online course
+Learn how to pay for outcomes, one step at a time. Six short modules take you through a real problem of your own. You finish with a brief for your manager and a roadmap for what to do next. Officials with a government email address receive a link right after they request access.
+
+[Request free access](https://learn.outcomesbasedfinance.org/){button}
+
 ## What changes for your organization
 - **More efficiency.** Providers can adjust the method. Payment follows what is achieved, so money moves toward what works.
 - **Working capital for providers.** An outcomes-based contract can give providers and their financers the certainty to raise working capital against it. Whether this is allowed depends on your country's rules.
