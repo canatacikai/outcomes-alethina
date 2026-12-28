@@ -51,6 +51,7 @@ def blocks(lines):
             rs=[]
             while i<len(lines) and lines[i].startswith('route: '): rs.append([x.strip() for x in lines[i][7:].split('|')]);i+=1
             out.append('<div class="routes">'+''.join(f'<div class="route"><div class="rh"><span class="rtag">{inline(g)}</span><h3>{inline(t)}</h3></div><div class="rb"><p>{inline(d)}</p><div class="rsec"><span class="rl">Best fit</span><p>{inline(b)}</p></div><div class="rsec"><span class="rl">Example</span><p>{inline(e)}</p></div></div></div>' for t,g,d,b,e in rs)+'</div>');continue
+        elif l.strip()=='::steps': out.append(STEPS)
         elif l.strip()=='::form': out.append(FORM)
         elif l.strip()=='::experience': out.append(experience_html())
         elif l.startswith('::diagram '): out.append(DIAGRAMS[l.split()[1]])
@@ -74,15 +75,19 @@ EXPERIENCE=[
 ('WWF T\u00fcrkiye','wwf-turkiye','Worked on structuring outcomes-based funding for nature-based solutions, including the conservation and restoration of seagrass meadows.'),
 ]
 def experience_html():
-    import os
-    cards=''
-    for n,slug,t in EXPERIENCE:
-        logo=''
-        for ext in ('svg','png'):
-            if os.path.exists(D/'logos'/f'{slug}.{ext}'): logo=f'<img class="xlogo" src="/logos/{slug}.{ext}" alt="{html.escape(n)}" loading="lazy">';break
-        head=logo or f'<span class="xname">{html.escape(n)}</span>'
-        cards+=f'<div class="xcard">{head}<h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></div>' if logo else f'<div class="xcard">{head}<p>{html.escape(t)}</p></div>'
-    return f'<div class="xgrid">{cards}</div><p class="xmore"><a href="https://www.alethina.com/approach-work">Select references and our approach</a></p>'
+    """one project large, the others as a plain list"""
+    big=next(x for x in EXPERIENCE if x[1]=='istka');rest=[x for x in EXPERIENCE if x is not big]
+    im=lambda n,s:f'<span class="lg"><img src="/logos/{s}.png" alt="" loading="lazy"></span>'
+    rows=''.join(f'<li>{im(n,s)}<div><h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></div></li>' for n,s,t in rest)
+    return (f'<div class="prac"><div class="big">{im(big[0],big[1])}<p class="q">\u0130stanbul Kodluyor, T\u00fcrkiye\u2019s first outcomes-based contract</p><h3>Istanbul Development Agency</h3><p>Advised the outcome payer, including negotiations with its investor. The contract was launched in August 2023.</p></div><ul class="cl">{rows}</ul></div><p class="xmore"><a href="https://www.alethina.com/approach-work">Select references and our approach</a></p>')
+_S='fill="none" stroke="#133144" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'
+ART=[f'''<svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="77" fill="#fff" stroke="#133144" stroke-width="3"/><path d="M14 112c30-22 48 6 74-8s38-12 58 2" {_S}/><circle cx="74" cy="82" r="34" fill="#D8E6EB" stroke="#133144" stroke-width="3"/><circle cx="74" cy="82" r="21" fill="#fff" stroke="#133144" stroke-width="3"/><circle cx="74" cy="82" r="8" fill="#DCFF96" stroke="#133144" stroke-width="3"/><path d="M74 82V28" {_S}/><path d="M74 28l32 11-32 12z" fill="#DCFF96" stroke="#133144" stroke-width="3" stroke-linejoin="round"/></svg>''',
+f'''<svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="77" fill="#fff" stroke="#133144" stroke-width="3"/><path d="M80 24v112M58 136h44" {_S}/><g stroke="#133144" stroke-width="3" stroke-linejoin="round"><path d="M50 32h58l14 12-14 12H50z" fill="#DBE3D9"/><path d="M110 62H48L34 74l14 12h62z" fill="#D8E6EB"/><path d="M54 92h54l14 12-14 12H54z" fill="#DCFF96"/></g><path d="M62 44h34M60 74h38M66 104h32" {_S}/></svg>''',
+f'''<svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="77" fill="#fff" stroke="#133144" stroke-width="3"/><path d="M46 30h46l16 16v78H46z" fill="#D8E6EB" stroke="#133144" stroke-width="3" stroke-linejoin="round"/><path d="M92 30v16h16M58 58h36M58 72h36M58 86h20" {_S}/><circle cx="106" cy="106" r="21" fill="#DCFF96" stroke="#133144" stroke-width="3"/><path d="M96 107l7 7 13-15" {_S}/></svg>''']
+STEP=[('Define the outcome','What should change, for whom, and how you will know.','The outcome you answer for.','The outcome you want to finance or fund.'),
+('Compare the options','The usual contract or a plain grant is often the right answer.','Buy conventionally, manage for outcomes, or link payment to outcomes.','Keep granting, invest in providers that deliver outcomes, or pay for outcomes directly.'),
+('Structure the financing','The contract, the measurement and the payment, only after the problem is clear.','Engage investors and funders to finance delivery.','Recycle your capital as a social investor, or become an outcome funder.')]
+STEPS='<ol class="path">'+''.join(f'<li><div class="art">{ART[n]}</div><div class="tx"><h3>{n+1}. {t}</h3><p>{d}</p></div><dl><div class="pu"><dt>Public entities</dt><dd>{a}</dd></div><div class="gm"><dt>Grant makers</dt><dd>{g}</dd></div></dl></li>' for n,(t,d,a,g) in enumerate(STEP))+'</ol>'
 # the form posts to the /contact address of the course site (repository pathway-program), which emails it to Alethina and stores nothing
 FORM='''<form class="req" method="post" action="https://learn.outcomesbasedfinance.org/contact">
 <div class="two"><p><label for="e">Your email address</label><input type="email" id="e" name="email" required maxlength="120" autocomplete="email"></p>
