@@ -70,7 +70,7 @@ EXPERIENCE=[
 ('National Treasury of South Africa','national-treasury','Supported its Cities Support Programme since 2022, helping metropolitan municipalities use impact investing and innovative finance.'),
 ('City of eThekwini','ethekwini',"Initiated and supported the design and structuring of South Africa's first municipal outcomes-based contract, from outcomes framework to rate card."),
 ('Istanbul Development Agency','istka',"Advised the outcome payer on \u0130stanbul Kodluyor, the country's first outcomes-based contract, launched in August 2023, including negotiations with its investor."),
-("T\u00fcrkiye Ministry of Technology and Industry",'moit',"Supported integrating innovative finance and impact investment models into the country's social entrepreneurship ecosystem."),
+("T\u00fcrkiye Ministry of Industry and Technology",'moit',"Supported integrating innovative finance and impact investment models into the country's social entrepreneurship ecosystem."),
 ('WWF T\u00fcrkiye','wwf-turkiye','Worked on structuring outcomes-based funding for nature-based solutions, including the conservation and restoration of seagrass meadows.'),
 ]
 def experience_html():
