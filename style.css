@@ -264,3 +264,6 @@ body{overflow-wrap:break-word}
 @media(max-width:900px){.path{grid-template-columns:1fr;grid-template-rows:none;gap:40px}.path li{grid-template-rows:auto;grid-row:auto}.path .art,.path .art svg{width:112px;height:112px}.path li::after{display:none!important}.path h3{margin-top:14px}.path .tx p{margin-bottom:14px}}
 @media(min-width:901px){.path{grid-template-rows:repeat(4,auto)}.path li{grid-row:span 4}.path dl{display:contents}.path .pu{margin-bottom:10px}}
 @media(max-width:900px){.path li{grid-template-columns:96px 1fr;gap:0 18px;align-items:center}.path .art,.path .art svg{width:96px;height:96px}.path h3{margin:0 0 4px;font-size:22px}.path .tx p{margin:0;font-size:17px}.path dl{grid-column:1/-1;margin-top:16px}}
+/* footer on phones: compact, links in two columns, each still 44px high for a thumb */
+@media(max-width:820px){footer{padding:34px 0 28px}footer .fgrid{gap:22px;min-height:0}footer .loc{margin-top:12px;font-size:16px}footer .social{margin:0;padding-top:16px}
+footer nav{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;font-size:17px;border-top:1px solid #4a6072;padding-top:12px}footer nav a{display:flex;align-items:center;min-height:44px;padding:0;margin:0}}
